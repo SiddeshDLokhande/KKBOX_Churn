@@ -12,7 +12,7 @@ st.set_page_config(page_title=" Churn Prediction and MLOps", layout="wide")
 @st.cache_resource
 def load_assets():
     model = joblib.load("./models/xgb_churn_model.pkl")
-    explainer = shap.TreeExplainer(model)
+    explainer = joblib.load("./models/shap_explainer.pkl")
     reference_data = pd.read_csv("./data/reference_data.csv")
     return model, explainer, reference_data
 

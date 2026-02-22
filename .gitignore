@@ -8,3 +8,4 @@ __pycache__/
 # Allow specific files needed for deployment
 !data/reference_data.csv
 !models/xgb_churn_model.pkl
+!models/shap_explainer.pkl
